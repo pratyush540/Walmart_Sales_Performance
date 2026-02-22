@@ -100,8 +100,14 @@ Power BI Dashboard
 - Identified top-performing branches
 - Detected declining branches
 - Evaluated category profitability
-- Analyzed payment behavior trends
+-<img width="1920" height="1080" alt="visual2" src="https://github.com/user-attachments/assets/d6c3118b-6d7e-45a1-8bf9-526eeec38322" />
+<img width="1920" height="1080" alt="visual" src="https://github.com/user-attachments/assets/b8522cb6-b9dd-414d-b602-bba7505014c2" />
+<img width="1920" height="1080" alt="visual3" src="https://github.com/user-attachments/assets/3738e7dc-326b-4147-92cd-1df3d57d993f" />
+ Analyzed payment behavior trends
 - Determined peak operational hours
+
+
+
 
 ---
 
